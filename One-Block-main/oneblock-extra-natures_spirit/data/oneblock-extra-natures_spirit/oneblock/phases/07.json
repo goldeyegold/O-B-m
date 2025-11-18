@@ -1,0 +1,151 @@
+{
+  "name": "",
+  "target": "oneblock:phases/07",
+  "list": [
+    {
+      "type": "block",
+      "id": "natures_spirit:aspen_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:maple_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:palo_verde_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:joshua_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:ghaf_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:saxaul_log",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:desert_turnip_root_block",
+      "weight": 1
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:desert_turnip_root_block",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:sandy_soil",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:pink_sand",
+      "weight": 5
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:pink_sandstone",
+      "weight": 4
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:chert",
+      "weight": 4
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:cyan_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:black_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:blue_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:brown_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:cyan_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:gray_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:green_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:light_blue_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:light_gray_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:lime_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:magenta_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:orange_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:pink_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:purple_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:red_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:white_chalk",
+      "weight": 2
+    },
+    {
+      "type": "block",
+      "id": "natures_spirit:yellow_chalk",
+      "weight": 2
+    }
+  ]
+}

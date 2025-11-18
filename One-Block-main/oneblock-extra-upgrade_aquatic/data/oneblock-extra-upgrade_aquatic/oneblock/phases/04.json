@@ -1,0 +1,23 @@
+{
+  "name": "",
+  "target": "oneblock:phases/04",
+  "list": [
+    {
+      "type": "block",
+      "id": "upgrade_aquatic:driftwood_log",
+      "weight": 8
+    },
+    {
+      "type": "mob",
+      "id": "upgrade_aquatic:perch",
+      "count": 1,
+      "weight": 3
+    },
+    {
+      "type": "mob",
+      "id": "upgrade_aquatic:pike",
+      "count": 1,
+      "weight": 2
+    }
+  ]
+}

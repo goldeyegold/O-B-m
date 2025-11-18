@@ -1,0 +1,41 @@
+{
+  "name": "",
+  "target": "oneblock:phases/06",
+  "list": [
+    {
+      "type": "block",
+      "id": "bloomingnature:forest_moss",
+      "weight": 5
+    },
+    {
+      "type": "mob",
+      "id": "bloomingnature:red_wolf",
+      "count": 1,
+      "weight": 2
+    },
+    {
+      "type": "mob",
+      "id": "bloomingnature:raccoon",
+      "count": 1,
+      "weight": 2
+    },
+    {
+      "type": "mob",
+      "id": "bloomingnature:turkey",
+      "count": 1,
+      "weight": 2
+    },
+    {
+      "type": "mob",
+      "id": "bloomingnature:owl",
+      "count": 1,
+      "weight": 2
+    },
+    {
+      "type": "mob",
+      "id": "bloomingnature:termite",
+      "count": 1,
+      "weight": 2
+    }
+  ]
+}

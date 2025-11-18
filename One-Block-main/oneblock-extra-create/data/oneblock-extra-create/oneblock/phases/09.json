@@ -1,0 +1,16 @@
+{
+  "name": "",
+  "target": "oneblock:phases/09",
+  "list": [
+    {
+      "type": "block",
+      "id": "create:zinc_ore",
+      "weight": 14
+    },
+    {
+      "type": "block",
+      "id": "create:veridium",
+      "weight": 6
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "",
+  "target": "oneblock:phases/11",
+  "list": [
+    {
+      "type": "block",
+      "id": "regions_unexplored:dead_log",
+      "weight": 8
+    }
+  ]
+}
